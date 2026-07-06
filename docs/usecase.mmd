@@ -1,0 +1,41 @@
+# Use Case Diagram — MechaLend
+
+```mermaid
+graph TD
+    M["Mahasiswa"]
+    A["Admin/Laboran"]
+
+    subgraph Sistem
+        UC1["Register / Login"]
+        UC2["Lihat Katalog Alat"]
+        UC3["Tambah ke Keranjang"]
+        UC4["Ajukan Peminjaman"]
+        UC5["Lihat Riwayat Peminjaman"]
+        UC6["Kelola Kategori"]
+        UC7["Kelola Alat"]
+        UC8["Approve / Reject Peminjaman"]
+        UC9["Tandai Pengembalian"]
+        UC10["Cetak PDF Bukti"]
+        UC11["Dashboard + Statistik"]
+    end
+
+    M --> UC1
+    M --> UC2
+    M --> UC3
+    M --> UC4
+    M --> UC5
+    M --> UC10
+
+    A --> UC1
+    A --> UC2
+    A --> UC6
+    A --> UC7
+    A --> UC8
+    A --> UC9
+    A --> UC10
+    A --> UC11
+```
+
+**Aktor:**
+- **Mahasiswa**: mendaftar, login, melihat katalog, mengelola keranjang, mengajukan peminjaman, melihat riwayat & cetak PDF bukti.
+- **Admin (Laboran)**: login, kelola CRUD kategori & alat, approve/reject pengajuan, tandai pengembalian, lihat dashboard statistik.

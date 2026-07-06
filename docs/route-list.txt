@@ -1,0 +1,32 @@
+
+  GET|HEAD        / ................................................................. home ΓÇ║ EquipmentController@index
+  POST            api/borrowings ........................................................... BorrowingController@store
+  GET|HEAD        api/equipments ..................................................................................... 
+  GET|HEAD        api/user ........................................................................................... 
+  GET|HEAD        borrowings ............................................ borrowings.index ΓÇ║ BorrowingController@index
+  POST            borrowings ............................................ borrowings.store ΓÇ║ BorrowingController@store
+  GET|HEAD        borrowings/{borrowing} .................................. borrowings.show ΓÇ║ BorrowingController@show
+  GET|HEAD        borrowings/{borrowing}/pdf ................................ borrowings.pdf ΓÇ║ BorrowingController@pdf
+  PATCH           borrowings/{borrowing}/status ........... borrowings.updateStatus ΓÇ║ BorrowingController@updateStatus
+  GET|HEAD        carts ........................................................... carts.index ΓÇ║ CartController@index
+  POST            carts ........................................................... carts.store ΓÇ║ CartController@store
+  PATCH           carts/{cart} .................................................. carts.update ΓÇ║ CartController@update
+  DELETE          carts/{cart} ................................................ carts.destroy ΓÇ║ CartController@destroy
+  GET|HEAD        categories ............................................. categories.index ΓÇ║ CategoryController@index
+  POST            categories ............................................. categories.store ΓÇ║ CategoryController@store
+  GET|HEAD        categories/create .................................... categories.create ΓÇ║ CategoryController@create
+  PUT|PATCH       categories/{category} ................................ categories.update ΓÇ║ CategoryController@update
+  DELETE          categories/{category} .............................. categories.destroy ΓÇ║ CategoryController@destroy
+  GET|HEAD        categories/{category}/edit ............................... categories.edit ΓÇ║ CategoryController@edit
+  GET|HEAD        dashboard .................................................... dashboard ΓÇ║ DashboardController@index
+  GET|HEAD        equipments ............................................ equipments.index ΓÇ║ EquipmentController@index
+  POST            equipments ............................................ equipments.store ΓÇ║ EquipmentController@store
+  GET|HEAD        equipments/create ................................... equipments.create ΓÇ║ EquipmentController@create
+  GET|HEAD        equipments/{equipment} .................................. equipments.show ΓÇ║ EquipmentController@show
+  PUT|PATCH       equipments/{equipment} .............................. equipments.update ΓÇ║ EquipmentController@update
+  DELETE          equipments/{equipment} ............................ equipments.destroy ΓÇ║ EquipmentController@destroy
+  GET|HEAD        equipments/{equipment}/edit ............................. equipments.edit ΓÇ║ EquipmentController@edit
+  GET|HEAD        equipments/{equipment}/qr ................................... equipments.qr ΓÇ║ EquipmentController@qr
+
+                                                                                                   Showing [28] routes
+

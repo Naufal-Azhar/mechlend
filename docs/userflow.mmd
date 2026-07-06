@@ -1,0 +1,35 @@
+# User Flow — MechaLend
+
+```mermaid
+sequenceDiagram
+    actor M as Mahasiswa
+    actor A as Admin
+    participant S as Sistem
+
+    Note over M,S: Alur Peminjaman
+    M->>S: Register / Login
+    M->>S: Lihat Katalog Alat (real-time stok)
+    M->>S: Tambah alat ke keranjang (quantity)
+    M->>S: Tentukan tanggal pinjam & kembali
+    M->>S: Ajukan peminjaman (status: pending)
+
+    Note over A,S: Alur Approval
+    A->>S: Lihat daftar pengajuan pending
+    A->>S: Approve (stok dipotong otomatis via DB Transaction)
+    M->>S: Ambil alat di lab
+
+    Note over A,S: Alur Pengembalian
+    M->>S: Kembalikan alat ke lab
+    A->>S: Validasi fisik & tandai returned (stok dikembalikan)
+
+    Note over M,S: Alur Admin Manajemen
+    A->>S: Kelola CRUD Kategori
+    A->>S: Kelola CRUD Alat (foto, serial, stok)
+    A->>S: Dashboard statistik + chart
+```
+
+**Alur Utama:**
+1. Mahasiswa register/login → lihat katalog → tambah keranjang → ajukan pinjaman → status pending.
+2. Admin lihat daftar pending → approve (stok alat otomatis berkurang via DB Transaction).
+3. Mahasiswa pinjam alat → setelah selesai, admin tandai returned → stok kembali.
+4. Admin kelola master data: kategori, alat (CRUD), dashboard statistik.
